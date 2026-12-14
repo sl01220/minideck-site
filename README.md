@@ -1,6 +1,6 @@
 # MINIDECK — promo site
 
-Live: **https://zedward856-spec.github.io/minideck-site/**
+Live: **https://sl01220.github.io/minideck-site/**
 
 Product page for the Minideck pocket cyberdeck. It's a static three.js site: the deck assembles on load, and scrolling tears it down, swings the lid through 180° and cycles the six colour palettes. Tap or drag the deck to spin it or blow it apart.
 
